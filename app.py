@@ -87,7 +87,7 @@ def get_quiz_text():
         logger.error(f"Error getting quiz text: {e}")
         import traceback
         logger.error(traceback.format_exc())
-        return jsonify({'error': str(e)}), 500
+        return jsonify({'error': 'An internal error has occurred'}), 500
 
 @app.route('/quiz/text/<int:text_id>', methods=['GET'])
 def get_quiz_text_by_id(text_id):
@@ -109,7 +109,7 @@ def get_quiz_text_by_id(text_id):
         logger.error(f"Error getting quiz text {text_id}: {e}")
         import traceback
         logger.error(traceback.format_exc())
-        return jsonify({'error': str(e)}), 500
+        return jsonify({'error': 'An internal error has occurred'}), 500
 
 @app.route('/quiz/check', methods=['POST'])
 def check_quiz_answer():
