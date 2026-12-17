@@ -160,7 +160,7 @@ def check_quiz_answer():
         logger.error(f"Error checking quiz answer: {e}")
         import traceback
         logger.error(traceback.format_exc())
-        return jsonify({'error': str(e)}), 500
+        return jsonify({'error': 'An internal error has occurred'}), 500
 
 def load_detector():
     """Load the AI Text Detector"""
